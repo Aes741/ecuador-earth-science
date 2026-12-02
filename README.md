@@ -1,45 +1,49 @@
 # Ecuador: A Country Shaped by Earth
 
-Static website for the PS 120 Earth Science country project.
+A static, multi-page website for the PS 120 Earth Science country project. It explores how Ecuador's location, landforms, water, climate, and ecosystems shape natural hazards, livelihoods, and regional connections.
 
-## Pages
+## Website pages
 
-- `index.html` — Home page and project overview
-- `about.html` — Personal connection and reflection prompts to personalize
-- `maps-location.html` — Week 2 maps, location, boundary history, and cartographers
-- `tectonics.html` — Plate Tectonics, Earthquakes, and Volcanoes
-- `weathering-erosion.html` — Weathering, Mass Wasting, Water and Wind Erosion, Drylands, and Glaciers
-- `water-coasts.html` — Fluvial Processes, Oceans, and Coastlines
-- `climate-biomes.html` — Climate Controls, Biomes, and Climate Change
-- `references.html` — APA-style references
+| Page | Contents |
+| --- | --- |
+| `index.html` | Project introduction, Ecuador's four natural regions, and links to the research sections |
+| `about.html` | Personal connection to Ecuador and a reflection on the natural world |
+| `maps-location.html` | Ecuador's location and coordinates, map set, projection notes, territorial history, and cartographer Pedro Vicente Maldonado |
+| `tectonics.html` | Nazca–South American plate boundary, earthquakes, tsunamis, volcanoes, mountain ranges, and mineral resources |
+| `weathering-erosion.html` | Weathering, the Alausí landslide, river erosion, the Río Coca crisis, drylands, glaciers, and related videos |
+| `water-coasts.html` | Flood risk, rivers and transport, trade, ocean currents, coastal processes, tsunami risk, and related videos |
+| `climate-biomes.html` | Atmospheric circulation, severe weather, Köppen–Geiger climates, biomes, native plants and animals, climate change, satellite imagery, and videos |
+| `references.html` | Research references and attributions for images, maps, and media |
 
-## Project structure
+## Project files
 
-- `assets/css/styles.css` — shared responsive styles
-- `assets/js/navigation.js` — accessible mobile hamburger navigation
+- `assets/css/styles.css` — Shared layout, responsive styling, and visual components.
+- `assets/js/navigation.js` — Mobile navigation and the optional music player.
+- `assets/images/` — Local images used by the pages.
+- `README.md` — Project overview and setup guidance.
 
-## Week 2 content
+The site uses plain HTML, CSS, and JavaScript. It has no package manager, build step, or required dependencies. Many maps, photographs, videos, and the optional music track are hosted by external services, so those resources need an internet connection.
 
-The Maps & Location page includes five map views, Ecuador's approximate coordinates and history, a projection note, and a profile of Ecuadorian cartographer Pedro Vicente Maldonado. Map and image sources are linked in each caption and listed in APA style on `references.html`.
+## Run locally
 
-## Week 4 content
+You can open `index.html` directly in a browser. To test the site over HTTP, run a local static server from the project folder:
 
-The Weathering page covers chemical and biological weathering, the 2023 Alausí landslide, Ecuador's major river systems, the Río Coca erosion crisis, wind erosion and drylands, desertification, and retreating Andean glaciers. Research links and APA references are included on the page and in `references.html`.
+```powershell
+py -m http.server 8000
+```
 
-## Week 6 content
+Then open <http://localhost:8000>. Press `Ctrl+C` in the terminal to stop the server.
 
-The Climate page covers Ecuador's position in global circulation and precipitation patterns, severe-weather hazards, Köppen climate zones, regional biomes, native plants and animals, and climate change. It includes dated 2024 NASA and Copernicus satellite images, a NASA Worldview link for exploring current imagery, and NOAA and NASA videos. The dated images are identified as historical observations, while NASA's daily VIIRS fire visualization is labeled as a global view. Sources and APA-style references are included on the page and in `references.html`.
+## Research and media
 
-## Preview
-
-Open `index.html` in a browser. The site uses plain HTML and CSS, so it does not need a build step. All page and asset paths are relative, which makes the site compatible with GitHub Pages project sites.
+The pages cite research in context and collect sources and media attributions on `references.html`. The climate page labels its satellite images as dated 2024 observations and links to NASA Worldview for exploring imagery by date. NASA's VIIRS fire visualization is global, not an Ecuador-only dataset.
 
 ## Publish with GitHub Pages
 
-1. Push the contents of this folder to a GitHub repository.
-2. In the repository, open **Settings → Pages**.
+1. Push the project files to a GitHub repository.
+2. Open **Settings → Pages**.
 3. Under **Build and deployment**, select **Deploy from a branch**.
-4. Choose the `main` branch and `/ (root)` folder, then save.
-5. Submit the published `https://<username>.github.io/<repository>/` URL for the assignment.
+4. Select the branch containing the site (usually `main`) and the `/ (root)` folder, then save.
+5. Once deployment finishes, open the published URL, usually `https://<username>.github.io/<repository>/`.
 
-Before submission, test the published pages, navigation, responsive layout, images, and external links on both a phone-sized and desktop-sized viewport.
+Before sharing the site, check the published pages, navigation, responsive layout, image and video loading, and external links on both desktop and mobile-sized screens.
