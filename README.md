@@ -17,7 +17,6 @@ Static website for the PS 120 Earth Science country project.
 
 - `assets/css/styles.css` — shared responsive styles
 - `assets/js/navigation.js` — accessible mobile hamburger navigation
-- `assets/images/kitty-working.png` — ChatGPT-generated placeholder image
 
 ## Week 2 content
 
