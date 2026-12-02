@@ -26,6 +26,10 @@ The Maps & Location page includes five map views, Ecuador's approximate coordina
 
 The Weathering page covers chemical and biological weathering, the 2023 Alausí landslide, Ecuador's major river systems, the Río Coca erosion crisis, wind erosion and drylands, desertification, and retreating Andean glaciers. Research links and APA references are included on the page and in `references.html`.
 
+## Week 6 content
+
+The Climate page covers Ecuador's position in global circulation and precipitation patterns, severe-weather hazards, Köppen climate zones, regional biomes, native plants and animals, and climate change. It includes dated 2024 NASA and Copernicus satellite images, a NASA Worldview link for exploring current imagery, and NOAA and NASA videos. The dated images are identified as historical observations, while NASA's daily VIIRS fire visualization is labeled as a global view. Sources and APA-style references are included on the page and in `references.html`.
+
 ## Preview
 
 Open `index.html` in a browser. The site uses plain HTML and CSS, so it does not need a build step. All page and asset paths are relative, which makes the site compatible with GitHub Pages project sites.
